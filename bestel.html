@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Lamis</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header>
+    <h1>Contact</h1>
+    <img src="images/lamis.jpg" alt="Lamis Abouamro" width="200" style="border-radius:50%;">
+    <nav>
+      <nav>
+        <a href="contact.html">contact</a> |
+        <a href="index.html">Home</a> |
+        <a href="bestel.html">Bestelformulier</a> |
+        <a href="projecten.html">Projecten</a>
+      </nav>
+  </header>
+  <section>
+    <h2>Vul je gegevens in</h2>
+    <form action="#" method="post">
+
+      <label for="naam">Naam:</label>
+      <input type="text" id="naam" name="naam" required placeholder="Vul je naam in">
+
+
+      <label for="telefoon">Telefoonnummer:</label>
+      <input type="tel" id="telefoon" name="telefoon" required pattern="[0-9]{10}" placeholder="Bijv. 0612345678">
+
+
+      <h3>Bestel hier je gerechten</h3>
+      <div class="formulier">
+
+        <div class="row">
+          <h2>Pizza Margherita</h2>
+          <div class="prijs">8.50</div>
+          <div class="input">
+            <input type="number" name="pizza" min="0" value="0">
+          </div>
+        </div>
+        <div class="row">
+          <h2>Pasta Carbonara</h2>
+          <div class="prijs">9,00</div>
+          <div class="input">
+            <input type="number" name="pasta" min="0" value="0">
+          </div>
+        </div>
+
+        <div class="row">
+          <h2>Salade Caesar</h2>
+          <div class="prijs">7,00</div>
+          <div class="input">
+            <input type="number" name="salade" min="0" value="0">
+          </div>
+        </div>
+
+        <div class="row">
+          <h2>Hamburger</h2>
+          <div class="prijs">6,50</div>
+          <div class="input">
+            <input type="number" name="hamburger" min="0" value="0">
+          </div>
+        </div>
+
+        <div class="row">
+          <h2>Frietjes</h2>
+          <div class="prijs">3,00</div>
+          <div class="input">
+            <input type="number" name="frietjes" min="0" value="0">
+          </div>
+        </div>
+        <div class="row">
+          <h2>Frikandel</h2>
+          <div class="prijs">2,75</div>
+          <div class="input">
+            <input type="number" name="Frikandel" min="0" value="0">
+          </div>
+        </div>
+
+      </div>
+      <input type="submit" value="Bestelling verzenden">
+    </form>
+
+    <img src="images/Schattige fastfood figuren op bord.png" alt="Lamis" width="100" class="overzicht foto" margin-top:
+      12px;>
+  </section>
+  <footer>
+    <p>&copy; 2025 Lamis Abouamro</p>
+  </footer>
+</body>
+</html>

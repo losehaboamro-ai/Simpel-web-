@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Lamis</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header>
+    <h1>Contact</h1>
+    <img src="images/lamis.jpg" alt="Lamis Abouamro" width="200" style="border-radius:50%;">
+    <nav>
+      <nav>
+        <a href="contact.html">contact</a> |
+        <a href="index.html">Home</a> |
+        <a href="bestel.html">Bestelformulier</a> |
+        <a href="projecten.html">Projecten</a>
+      </nav>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Stuur je gegevens</h2>
+      <p>Vul hieronder je naam, leeftijd en e-mail in. Klik op <strong>Verzenden</strong> om het formulier te versturen.
+      </p>
+
+      <form action="#" method="post" id="contactForm">
+        <!-- Naam -->
+        <label for="naam">Naam</label>
+        <input type="text" id="naam" name="naam" required pattern="[A-Za-zÀ-ÿ\s\-']{2,50}"
+          title="Gebruik alleen letters, spaties en - ' (2-50 tekens)" placeholder="Bijv. Lamis Abouamro">
+
+        <!-- E-mail -->
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" required placeholder="naam@example.com"
+          title="Voer een geldig e-mail adres in">
+
+        <!-- Leeftijd -->
+        <label for="leeftijd">Leeftijd</label>
+        <input type="number" id="leeftijd" name="leeftijd" required min="10" max="120" step="1" placeholder="Bijv. 20">
+
+        <div class="form-actions">
+          <button type="submit">Verzenden</button>
+        </div>
+
+        <p class="hint">Tip: de knop bovenaan is gewoon tekst — gebruik korte duidelijke woorden zoals
+          <em>Verzenden</em>, <em>Opslaan</em> of <em>Contact opnemen</em>.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Lamis Abouamro</p>
+  </footer>
+</body>
+
+</html>
